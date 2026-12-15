@@ -64,7 +64,7 @@ th{background:#EFE8DA;font-weight:600}
 .site-foot .wrap{padding-top:32px;padding-bottom:32px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:14px;color:#55625A}
 .wa-float{position:fixed;right:16px;bottom:16px;z-index:10;display:inline-flex;align-items:center;gap:8px;min-height:52px;padding:0 20px;border-radius:999px;background:#1E4535;color:#F8F4EC;font:500 15px Poppins,system-ui,sans-serif;text-decoration:none;box-shadow:0 1px 2px rgba(23,33,28,.06),0 8px 24px rgba(23,33,28,.18)}
 .wa-float:hover{color:#F8F4EC;background:#17211C}
-@media (max-width:640px){.site-head nav{display:none}.site-head .btn{display:none}.city{padding:18px}}
+@media (max-width:640px){header nav{display:none!important}.city{padding:18px}}
 </style>
 <style>
 .posts{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;margin-top:32px}
@@ -77,17 +77,19 @@ th{background:#EFE8DA;font-weight:600}
 </style>
 </head>
 <body>
-<header class="site-head">
-<div class="wrap">
-<a href="../index.html" aria-label="Land Grow Realty home" style="display:flex"><img src="../images/logo.png" alt="Land Grow Realty" width="180" height="42" style="width:180px;height:auto;display:block"></a>
-<nav aria-label="Main">
-<a href="../index.html#overview">Villas</a>
-<a href="../index.html#gallery">Gallery</a>
-<a href="../index.html#location">Location</a>
-<a href="index.html" aria-current="page">Blog</a>
-<a href="../index.html#enquire">Price &amp; enquiry</a>
+<header style="background: #F8F4EC; border-bottom: 1px solid #DDD4C3">
+<div style="max-width: 1200px; margin: 0 auto; padding: 14px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="../index.html" aria-label="Land Grow Realty home" style="display: flex"><img src="../images/logo.png" alt="Land Grow Realty" width="180" height="42" style="width: 180px; height: auto; display: block"></a>
+<nav aria-label="Sections" style="display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 15px; font-weight: 500">
+<a href="../index.html#overview" style="text-decoration: none; padding: 10px 0">Overview</a>
+<a href="../index.html#gallery" style="text-decoration: none; padding: 10px 0">Gallery</a>
+<a href="../index.html#plan" style="text-decoration: none; padding: 10px 0">Floor plan</a>
+<a href="../index.html#location" style="text-decoration: none; padding: 10px 0">Location</a>
+<a href="../index.html#faq" style="text-decoration: none; padding: 10px 0">FAQ</a>
+<a href="index.html" aria-current="page" style="border-bottom: 2px solid #C9973F; text-decoration: none; padding: 10px 0">Blog</a>
+<a href="../index.html#enquire" style="text-decoration: none; padding: 10px 0">Price &amp; enquiry</a>
 </nav>
-<a class="btn" href="https://wa.me/917009447110?text=Hi%20Jashan%2C%20I%20read%20your%20blog%20and%20would%20like%20details%20on%20the%20Kharar%20villas." target="_blank" rel="noopener">WhatsApp us</a>
+<a href="https://wa.me/917009447110?text=Hi%20Jashan%2C%20I%20saw%20the%203BHK%20villas%20in%20Kharar%20and%20would%20like%20more%20details." target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border-radius: 8px; background: #1E4535; color: #F8F4EC; font-size: 15px; font-weight: 500; text-decoration: none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"></path></svg>WhatsApp us</a>
 </div>
 </header>
 

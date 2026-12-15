@@ -85,6 +85,23 @@ th{background:#EFE8DA;font-weight:600}
 .related a:hover{border-color:#1E4535}
 .crumbs{font-size:14px;color:#55625A}.crumbs a{text-decoration:none}
 </style>
+<style>
+/* Mobile menu */
+header{position:relative}
+.m-menu{display:none}
+@media (max-width:640px){
+.m-menu{display:block}
+.m-menu>summary{list-style:none;display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border:1px solid #C9BFAE;border-radius:8px;background:#FFFFFF;color:#1E4535;cursor:pointer}
+.m-menu>summary::-webkit-details-marker{display:none}
+.m-menu .m-close{display:none}
+.m-menu[open] .m-open{display:none}
+.m-menu[open] .m-close{display:block}
+.m-menu nav{position:absolute;left:0;right:0;top:100%;z-index:50;display:flex!important;flex-direction:column;background:#F8F4EC;border-bottom:1px solid #DDD4C3;box-shadow:0 12px 24px rgba(23,33,28,.12);padding:8px 24px 16px}
+.m-menu nav a{display:block;padding:14px 0!important;border-bottom:1px solid #EFE8DA;font-size:16px;font-weight:500;text-decoration:none;color:#17211C}
+.m-menu nav a:last-child{border-bottom:0}
+.m-menu nav a[aria-current]{color:#1E4535;font-weight:600}
+}
+</style>
 </head>
 <body>
 <header style="background: #F8F4EC; border-bottom: 1px solid #DDD4C3">
@@ -100,6 +117,15 @@ th{background:#EFE8DA;font-weight:600}
 <a href="../index.html#enquire" style="text-decoration: none; padding: 10px 0">Price &amp; enquiry</a>
 </nav>
 <a href="https://wa.me/917009447110?text=Hi%20Jashan%2C%20I%20saw%20the%203BHK%20villas%20in%20Kharar%20and%20would%20like%20more%20details." target="_blank" rel="noopener" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border-radius: 8px; background: #1E4535; color: #F8F4EC; font-size: 15px; font-weight: 500; text-decoration: none"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.5L3 21l2-5.5A8.4 8.4 0 1 1 21 11.5z"></path></svg>WhatsApp us</a>
+<details class="m-menu"><summary aria-label="Open menu"><svg class="m-open" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="m-close" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></summary><nav aria-label="Mobile menu">
+<a href="../index.html#overview">Overview</a>
+<a href="../index.html#gallery">Gallery</a>
+<a href="../index.html#plan">Floor plan</a>
+<a href="../index.html#location">Location</a>
+<a href="../index.html#faq">FAQ</a>
+<a href="index.html" aria-current="page">Blog</a>
+<a href="../index.html#enquire">Price &amp; enquiry</a>
+</nav></details>
 </div>
 </header>
 
@@ -179,5 +205,6 @@ th{background:#EFE8DA;font-weight:600}
 </footer>
 
 <a class="wa-float" href="https://wa.me/917009447110?text=Hi%20Jashan%2C%20I%20read%20your%20blog%20and%20would%20like%20details%20on%20the%20Kharar%20villas." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
+<script>document.querySelectorAll(".m-menu nav a").forEach(function(a){a.addEventListener("click",function(){var d=a.closest("details");if(d)d.removeAttribute("open");});});</script>
 </body>
 </html>

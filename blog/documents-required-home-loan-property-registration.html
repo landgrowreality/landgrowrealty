@@ -124,6 +124,14 @@ header{position:relative}
 .m-menu nav a[aria-current]{color:#1E4535;font-weight:600}
 }
 </style>
+<style>
+/* Back to top button */
+.to-top{position:fixed;right:16px;bottom:80px;z-index:10;width:48px;height:48px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #DDD4C3;border-radius:999px;background:#FFFFFF;color:#1E4535;cursor:pointer;box-shadow:0 1px 2px rgba(23,33,28,.08),0 4px 12px rgba(23,33,28,.12);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:#F3E6CC}
+.to-top:focus-visible{outline:3px solid #C9973F;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.to-top{transition:none}}
+</style>
 </head>
 <body>
 <header style="background: #F8F4EC; border-bottom: 1px solid #DDD4C3">
@@ -254,5 +262,7 @@ header{position:relative}
 
 <a class="wa-float" href="https://wa.me/917009447110?text=Hi%20Jashan%2C%20I%20read%20your%20blog%20and%20would%20like%20details%20on%20the%20Kharar%20villas." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
 <script>document.querySelectorAll(".m-menu nav a").forEach(function(a){a.addEventListener("click",function(){var d=a.closest("details");if(d)d.removeAttribute("open");});});</script>
+<button type="button" class="to-top" aria-label="Back to top" title="Back to top"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>(function(){var b=document.querySelector(".to-top");if(!b)return;function u(){b.classList.toggle("show",window.scrollY>400);}window.addEventListener("scroll",u,{passive:true});u();b.addEventListener("click",function(){var r=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;window.scrollTo({top:0,behavior:r?"auto":"smooth"});var h=document.querySelector("header a, header");if(h&&h.focus){h.focus({preventScroll:true});}});})();</script>
 </body>
 </html>

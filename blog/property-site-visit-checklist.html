@@ -222,5 +222,27 @@ header{position:relative}
 
 <a class="wa-float" href="https://wa.me/917009447110?text=Hi%20Jashan%2C%20I%20read%20your%20blog%20and%20would%20like%20details%20on%20the%20Kharar%20villas." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
 <script>document.querySelectorAll(".m-menu nav a").forEach(function(a){a.addEventListener("click",function(){var d=a.closest("details");if(d)d.removeAttribute("open");});});</script>
+<style>
+/* Back to top */
+.to-top{position:fixed;right:16px;bottom:84px;z-index:10;display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;padding:0;border:1px solid #C9BFAE;border-radius:999px;background:#FFFFFF;color:#1E4535;cursor:pointer;box-shadow:0 1px 2px rgba(23,33,28,.06),0 8px 24px rgba(23,33,28,.14);opacity:0;visibility:hidden;transform:translateY(8px);transition:opacity .2s,transform .2s,visibility .2s}
+.to-top.show{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:#1E4535;color:#F8F4EC;border-color:#1E4535}
+.to-top:focus-visible{outline:2px solid #1E4535;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.to-top{transition:none}}
+</style>
+<button type="button" class="to-top" aria-label="Back to top" title="Back to top"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5"></path><path d="M5 12l7-7 7 7"></path></svg></button>
+<script>
+(function () {
+  var btn = document.querySelector('.to-top');
+  if (!btn) return;
+  var toggle = function () { btn.classList.toggle('show', window.scrollY > 400); };
+  window.addEventListener('scroll', toggle, { passive: true });
+  toggle();
+  btn.addEventListener('click', function () {
+    var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+  });
+})();
+</script>
 </body>
 </html>
